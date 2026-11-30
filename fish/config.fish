@@ -36,9 +36,11 @@ if status is-interactive
                 abbr -a nxc 'sudo nvim /etc/nixos/configuration.nix'
                 abbr -a nxr 'sudo nixos-rebuild switch'
                 abbr -a nxru 'sudo nixos-rebuild switch --upgrade'
+                alias lsn='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --short-nix'
+                alias lsn='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --short-nix --all'
 
                 # --- Android ---
-            else if set -q ANDROID_ROOT; or test (uname -o) = Android
+            else if string match -q "*com.termux" "$PREFIX"
                 # fastfetch
                 #set ff_short "android-ff-short.jsonc"
                 #set ff_long "android-ff-long"
@@ -80,6 +82,7 @@ if status is-interactive
     abbr -a lg lazygit
     abbr -a q exit
     abbr -a torlink 'npx torlnk'
+    abbr -a frz 'freeze -c ~/.config/freeze/user.json'
 
     alias ls='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions'
     alias lsa='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --all'
