@@ -1,6 +1,26 @@
-fish_add_path /Users/arxek147/.lmstudio/bin
-fish_add_path /Users/arxek147/.lazyff/bin
-fish_add_path $HOME/.cargo/bin
+# /--- Add pathes ---\
+
+set -l custom_paths \
+    "$HOME/.local/bin" \
+    "$HOME/.lmstudio/bin" \
+    "$HOME/.lazyff/bin" \
+    "$HOME/.cargo/bin"
+
+for p in $custom_paths
+    if test -d "$p"
+        fish_add_path -g "$p"
+    end
+end
+
+if test -x /opt/homebrew/bin/brew
+    eval (/opt/homebrew/bin/brew shellenv)
+else if test -x /usr/local/bin/brew
+    eval (/usr/local/bin/brew shellenv)
+end
+
+# \--- Add pathes ---/
+
+# /--- Main block ---\
 
 if status is-interactive
     set -g fish_greeting ""
@@ -21,6 +41,7 @@ if status is-interactive
             abbr -a bi 'brew install'
             abbr -a bic 'brew install --cask'
             abbr -a buu 'brew update && brew upgrade'
+            abbr -a sc save-configs
 
             # --- Linux ---
         case Linux
@@ -86,9 +107,11 @@ if status is-interactive
 
     alias ls='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions'
     alias lsa='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --all'
+
+    # \--- Universal ---/
 end
 
-# \--- Universal ---/
+# \--- Main block ---/
 
 # /--- Functions ---\
 
