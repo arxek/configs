@@ -27,7 +27,7 @@ if status is-interactive
 
     # /--- OS specific ---\
 
-    switch (uname)
+    switch (uname -o)
         # --- macOS ---
         case Darwin
             # fastfetch
