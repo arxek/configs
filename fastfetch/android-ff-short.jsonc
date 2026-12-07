@@ -22,7 +22,7 @@ Android
     },
     {
       "type":     "os",
-      "key":      "├─",
+      "key":      "├─",
       "keyColor": "green"
     },
 
@@ -42,11 +42,6 @@ Android
       "type":     "cpu",
       "format":   "{name}",
       "key":      "├─󰻠",
-      "keyColor": "green"
-    },
-    {
-      "type":     "gpu",
-      "key":      "├─󰍛",
       "keyColor": "green"
     },
 
