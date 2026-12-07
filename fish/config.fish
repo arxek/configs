@@ -43,15 +43,27 @@ if status is-interactive
             abbr -a buu 'brew update && brew upgrade'
             abbr -a sc save-configs
 
+            # --- Android ---
+        case Android
+            # fastfetch
+            #set ff_short "android-ff-short.jsonc"
+            #set ff_long "android-ff-long"
+
+            # alias
+            abbr -a pi 'pkg install'
+            abbr -a puu 'pkg update && pkg upgrade'
+
             # --- Linux ---
-        case Linux
+        case GNU/Linux Linux
+            # fastfetch global
+            set ff_short "config.jsonc"
+            set ff_long "config.jsonc"
+
             # --- NixOS ---
             if test -e /etc/NIXOS
                 # fastfetch
                 #set ff_short = "nixos-ff-short.jsonc"
                 #set ff_long = "nixos-ff-long.jsonc"
-                set ff_short = "config.jsonc"
-                set ff_long = "config.jsonc" # TEMPORARY
 
                 # alias
                 abbr -a nxc 'sudo nvim /etc/nixos/configuration.nix'
@@ -59,18 +71,6 @@ if status is-interactive
                 abbr -a nxru 'sudo nixos-rebuild switch --upgrade'
                 alias lsn='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --short-nix'
                 alias lsn='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --short-nix --all'
-
-                # --- Android ---
-            else if string match -q "*com.termux" "$PREFIX"
-                # fastfetch
-                #set ff_short "android-ff-short.jsonc"
-                #set ff_long "android-ff-long"
-                set ff_short = "config.jsonc"
-                set ff_long = "config.jsonc" # TEMPORARY
-
-                # alias
-                abbr -a pi 'pkg install'
-                abbr -a puu 'pkg update && upgrade'
             end
     end
 
@@ -81,8 +81,8 @@ if status is-interactive
     # fastfetch
     if type -q fastfetch
         fastfetch --config "$HOME/.config/fastfetch/$ff_short"
-        abbr -a f 'fastfetch --config ~/.config/fastfetch/$ff_short'
-        abbr -a ff 'fastfetch --config ~/.config/fastfetch/$ff_long'
+        abbr -a f "fastfetch --config ~/.config/fastfetch/$ff_short"
+        abbr -a ff "fastfetch --config ~/.config/fastfetch/$ff_long"
 
     end
     # oh-my-posh
