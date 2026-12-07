@@ -47,7 +47,7 @@ if status is-interactive
         case Android
             # fastfetch
             set ff_short "android-ff-short.jsonc"
-            set ff_long "android-ff-long"
+            set ff_long android-ff-long
 
             # alias
             abbr -a pi 'pkg install'
