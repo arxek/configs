@@ -1,0 +1,59 @@
+/*
+Android
+*/
+
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "small",
+    "padding": {
+      "right": 1
+    }
+  },
+  "display": {
+    "separator": " "
+  },
+
+  "modules": [
+    {
+      "type":     "title",
+      "key":      "╭─",
+      "keyColor": "green"
+    },
+    {
+      "type":     "os",
+      "key":      "├─",
+      "keyColor": "green"
+    },
+
+    {
+      "type":     "host",
+      "key":      "├─󰌢",
+      "keyColor": "green"
+    },
+
+    {
+      "type":     "uptime",
+      "key":      "├─󰅐",
+      "keyColor": "green"
+    },
+
+    {
+      "type":     "cpu",
+      "format":   "{name}",
+      "key":      "├─󰻠",
+      "keyColor": "green"
+    },
+    {
+      "type":     "gpu",
+      "key":      "├─󰍛",
+      "keyColor": "green"
+    },
+
+    {
+      "type":     "memory",
+      "key":      "╰─",
+      "keyColor": "green"
+    },
+  ]
+}
