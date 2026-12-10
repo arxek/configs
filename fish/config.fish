@@ -78,6 +78,9 @@ if status is-interactive
 
     # /--- Universal ---\
 
+    set -gx EDITOR nvim
+    set -gx VISUAL nvim
+
     # fastfetch
     if type -q fastfetch
         fastfetch --config "$HOME/.config/fastfetch/$ff_short"
