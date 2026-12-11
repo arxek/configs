@@ -107,6 +107,7 @@ if status is-interactive
     abbr -a q exit
     abbr -a torlink 'npx torlnk'
     abbr -a frz 'freeze -c ~/.config/freeze/user.json'
+    abbr -a t tmux
 
     alias ls='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions'
     alias lsa='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --all'
