@@ -1,0 +1,31 @@
+[icon]
+prepend_globs = [
+  { url = "**/fish/", text = "", fg = "#03a9f4" },
+  { url = "**/nvim/", text = "", fg = "#03a9f4" },
+  { url = "**/yazi/", text = "󰇥", fg = "#03a9f4" },
+
+  { url = "/{home,Users}/*/main/", text = "", fg = "#00bcd4" },
+  { url = "/{home,Users}/*/main/games/", text = "󰊗", fg = "#03a9f4" },
+  { url = "/{home,Users}/*/main/git/", text = "", fg = "#F05133" },
+  { url = "/{home,Users}/*/main/mc/", text = "󰍳", fg = "#22c55e" },
+  { url = "/{home,Users}/*/main/wallpapers*/", text = "", fg = "#03a9f4" },
+
+  { url = "/{home,Users}/*/main/vs/", text = "", fg = "#1e40af" },
+  { url = "/{home,Users}/*/main/vs/py/", text = "", fg = "#ffbc03" },
+  { url = "/{home,Users}/*/main/vs/rs/", text = "", fg = "#dea584" },
+	{ url = "/{home,Users}/*/main/vs/c/", text = "", fg = "#599eff" },
+	{ url = "/{home,Users}/*/main/vs/bash/", text = "", fg = "#4d5a5e" },
+  { url = "*.app/", text = "", fg = "#9f0500"}
+]
+
+#03a9f4 - default folder
+#3b82f6
+#2563eb
+#1d4ed8
+#1e40af
+
+#9f0500
+
+#22c55e
+#16a34a
+#4ade80
