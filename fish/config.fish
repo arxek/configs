@@ -78,8 +78,13 @@ if status is-interactive
 
     # /--- Universal ---\
 
-    set -gx EDITOR nvim
-    set -gx VISUAL nvim
+    set -gx EDITOR vim
+    set -gx VISUAL vim
+
+    if type -q nvim
+        set -gx EDITOR nvim
+        set -gx VISUAL nvim
+    end
 
     # fastfetch
     if type -q fastfetch
@@ -101,6 +106,7 @@ if status is-interactive
     abbr -a c clear
     abbr -a cb 'cbonsai -i -l'
     abbr -a py python
+    abbr -a rs 'rustc -C opt-level=3 -C target-cpu=native -C lto=fat -C codegen-units=1 -C panic=abort'
     abbr -a b btop
     abbr -a v nvim
     abbr -a lg lazygit
