@@ -1,5 +1,19 @@
 [mgr]
 prepend_keymap = [
-	{ on = [ "g", "m" ], run = "cd ~/main/",  desc = "Go main/"},
-	{ on = [ "g", "v" ], run = 'cd ~/main/vs/', desc = 'Go vs/'},
+	{ on = [ "g", "m" ], run = "cd ~/main/",  desc = "Go to main/"},
+	{ on = [ "g", "v" ], run = 'cd ~/main/vs/', desc = 'Go to vs/'},
+  { on = [ "g", "G" ], run = 'cd ~/main/git/', desc = 'Go to git/' },
+  { on = [ "g", "/" ], run = 'cd /', desc = 'Go to /' },
+
+  { on = "<C-g>", run = 'shell lazygit --block', desc = 'open lazygit'},
+
+  # --- sys-clipboard plugin ---
+  { on  = "y", run = [ "yank", 'plugin sys-clipboard -- --action=copy' ], desc = "Yank selected files (copy)" },
+  { on  = "x", run = [ "yank --cut", 'plugin sys-clipboard -- --action=copy' ], desc = "Yank selected files (cut)" },
+  { on  = "<C-p>", run = [ 'plugin sys-clipboard -- --action=paste' ], desc = "Paste yanked system sys-clipboard files" },
+
+  # --- toggle-pane plugin ---
+  { on   = "T", run  = "plugin toggle-pane min-preview", desc = "Show or hide the preview pane" },
+  { on   = "<C-Space>", run  = [ "plugin toggle-pane max-preview", "plugin mediainfo -- toggle-metadata" ], desc = "Show or hide the preview pane" },
 ]
+
