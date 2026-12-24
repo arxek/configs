@@ -27,12 +27,18 @@ if status is-interactive
 
     set -gx EDITOR vim
     set -gx VISUAL vim
+    abbr -a v vim
+
+    if type -q nvim
+        set -gx EDITOR nvim
+        set -gx VISUAL nvim
+        abbr -a v nvim
+    end
 
     # alias
 
     abbr -a c clear
     abbr -a q exit
-    abbr -a v vim
 
     if type -q fastfetch
         abbr -a f fastfetch
