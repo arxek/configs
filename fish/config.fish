@@ -80,10 +80,12 @@ if status is-interactive
 
     set -gx EDITOR vim
     set -gx VISUAL vim
+    abbr -a v vim
 
     if type -q nvim
         set -gx EDITOR nvim
         set -gx VISUAL nvim
+        abbr -a v nvim
     end
 
     # fastfetch
@@ -108,12 +110,12 @@ if status is-interactive
     abbr -a py python
     abbr -a rs 'rustc -C opt-level=3 -C target-cpu=native -C lto=fat -C codegen-units=1 -C panic=abort'
     abbr -a b btop
-    abbr -a v nvim
     abbr -a lg lazygit
     abbr -a q exit
     abbr -a torlink 'npx torlnk'
     abbr -a frz 'freeze -c ~/.config/freeze/user.json'
     abbr -a t tmux
+    abbr -a n 'sudo nextdns'
 
     alias ls='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions'
     alias lsa='eza --oneline --icons --long --sort=extension --time-style=long-iso --no-user --no-permissions --all'
