@@ -3,5 +3,15 @@ use = "boydaihungst/mediainfo"
 rev = "f6e4760"
 hash = "45f41d67cf4a0b0943c590a9dfd67b85"
 
+[[plugin.deps]]
+use = "XYenon/clipboard"
+rev = "4b4b6c5"
+hash = "cdcc9c84c9757d585af78c87b012f38b"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "8fcb469"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
+
 [flavor]
 deps = []
